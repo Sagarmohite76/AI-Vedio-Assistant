@@ -1,0 +1,13 @@
+.git
+.gitignore
+myenv/
+.env
+downloads/
+downloades/
+uploads/
+vector_db/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/

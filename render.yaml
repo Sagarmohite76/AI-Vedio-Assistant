@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: ai-video-assistant
+    runtime: docker
+    plan: free # Can be upgraded to 'starter' or higher for more memory/CPU
+    envVars:
+      - key: WHISPER_MODEL
+        value: tiny
+      - key: MISTRAL_API_KEY
+        sync: false
+      - key: SARVAM_API_KEY
+        sync: false
